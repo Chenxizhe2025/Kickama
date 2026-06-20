@@ -133,7 +133,7 @@ MODULES = [
         name="v2-market-stream",
         language="Ruby",
         dir=ROOT / "v2" / "services",
-        build_cmd=["ruby", "-c", "market_stream.rb"],
+        build_cmd=["ruby", "market_stream_test_runner.rb"],
         clean_cmd=["echo", "Ruby has no build artifacts to clean"],
         build_dir=None,
     ),
